@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Altinn.App.Core.Models.Notifications.Future;
 using Altinn.Platform.Storage.Interface.Models;
 
 namespace Altinn.App.Api.Models;
@@ -37,6 +38,11 @@ public class InstansiationInstance
     /// Gets or sets the type of finished status of the instance.
     /// </summary>
     public InstanceStatus? Status { get; set; }
+
+    /// <summary>
+    /// Gets or sets the notifications to send to the instance owner related to the instansiation of the instance.
+    /// </summary>
+    public NotificationOrderRequest Notification { get; set; }
 
     /// <inheritdoc/>
     public override string ToString()
